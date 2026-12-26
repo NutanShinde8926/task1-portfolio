@@ -1,8 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16pa 40px;
+  padding: 16px 40px;
   background: #1f2937;
   color: white;
 }
@@ -12,7 +22,7 @@
   gap: 24px;
 }
 
-links a{
+.links a{
   color: white;
   text-decoration: none;
 }
