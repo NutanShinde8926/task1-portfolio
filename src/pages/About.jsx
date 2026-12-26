@@ -1,4 +1,5 @@
 const About =()=>{
+    const skills = ['HTML', 'CSS', 'JavaScript', 'React', 'Bootstrap', 'Java', 'Git & GitHub'];
     return(
         <div className="about">
       <h1>About Me</h1>
